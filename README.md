@@ -90,3 +90,7 @@ Product details: https://message-assistent.pro/products/knowledge-agent.html
 - Telegram Agent: Knowledge Base: https://message-assistent.pro/products/knowledge-agent.html
 - YouTube: https://www.youtube.com/@message-assistent
 - Support and help: https://message-assistent.pro/help.html
+
+## Buyer guide and alternatives
+
+See the [Knowledge Base buyer guide](docs/BUYER-GUIDE.md) for source-grounded answers, limitations and adjacent platforms.
